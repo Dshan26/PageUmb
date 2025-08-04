@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Familia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Conoce a nuestra familia</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#intro">Inicio</a></li>
+                <li><a href="#miembros">Miembros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Nuestra historia</h2>
+            <p>Somos una familia unida que disfruta de pasar tiempo juntos, reír y crear recuerdos. ¡Te invitamos a conocernos!</p>
+        </section>
+
+        <section id="miembros">
+            <h2>Los miembros de la familia</h2>
+
+            <article>
+                <h3>Juan Pérez (El padre)</h3>
+                <img src="assets/juan.jpeg">
+                <p>Juan es el pilar de la familia. Le encanta la jardinería y preparar asados los fines de semana.</p>
+            </article>
+
+            <article>
+                <h3>María López (La madre)</h3>
+                <img src="assets/maria.jpeg">
+                <p>María es la creativa. Su pasión es la lectura y pintar cuadros al óleo en su tiempo libre.</p>
+            </article>
+
+            <article>
+                <h3>Sofía Pérez (La hija)</h3>
+                <img src="assets/sofia.jpeg" alt="Foto de Sofía, la hija, jugando con su mascota.">
+                <p>Sofía es la deportista de la casa. Juega fútbol y le encanta cuidar de su perro, Max.</p>
+            </article>
+        </section>
+
+        <aside aria-label="Información adicional de la familia">
+            <h4>¿Sabías que...?</h4>
+            <p>Tenemos una tradición de ver una película de comedia cada viernes por la noche.</p>
+        </aside>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Si quieres saludarnos, escríbenos a nuestro correo.</p>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Familia Pérez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
